@@ -73,7 +73,7 @@ featuredImageCredit: "Photo by Tima Miroshnichenko on Pexels"
 </div>
 
 
-<a href="#" class="v2-btn primary">Request your cleaning proposal</a>
+<a href="/get-started/" class="v2-btn primary">Request your cleaning proposal</a>
 
 
 </div>

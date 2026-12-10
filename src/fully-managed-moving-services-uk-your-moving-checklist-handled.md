@@ -71,7 +71,7 @@ featuredImageCredit: "Photo by RDNE Stock project on Pexels"
 </div>
 
 
-<a href="#" class="v2-btn primary">Talk to us about your move</a>
+<a href="/get-started/" class="v2-btn primary">Talk to us about your move</a>
 
 
 </div>

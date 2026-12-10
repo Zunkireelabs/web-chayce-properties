@@ -71,7 +71,7 @@ featuredImageCredit: "Photo by Cara Denison on Pexels"
 </div>
 
 
-<a href="#" class="v2-btn primary">Tell us about your fleet</a>
+<a href="/get-started/" class="v2-btn primary">Tell us about your fleet</a>
 
 
 </div>

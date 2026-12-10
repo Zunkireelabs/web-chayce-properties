@@ -79,7 +79,7 @@ featuredImageCredit: "Photo by SHVETS production on Pexels"
 </div>
 
 
-<a href="#" class="v2-btn primary">Get a packing quote for your move</a>
+<a href="/get-started/" class="v2-btn primary">Get a packing quote for your move</a>
 
 
 </div>
