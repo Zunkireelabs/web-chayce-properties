@@ -108,6 +108,20 @@ Figures and advice are summarised from these sources as published and may change
 <!-- SEOAI:FAQ:START --><!-- SEOAI:FAQ:END -->
 <!-- SEOAI:SCHEMA:START --><!-- SEOAI:SCHEMA:END -->
 <!-- SEOAI:INTERNALLINKS:START --><!-- SEOAI:INTERNALLINKS:END -->
-<!-- SEOAI:EXPANDEDCONTENT:START --><!-- SEOAI:EXPANDEDCONTENT:END -->
+<!-- SEOAI:EXPANDEDCONTENT:START -->
+
+## Why sorting by category works better than room by room
+
+Clothing, books, kitchenware and paperwork are easier to judge when you can see everything of one type together. Sorting room by room spreads each type across the house, so it is harder to see how much you own and what is genuinely worth keeping. Work through one category at a time and put each item on the keep, sell, donate or let-go pile. Before you start, write down the items with real use or real meaning to you. That list gives you something to measure everything else against.
+
+## How to use the "decide later" box
+
+Alongside the four piles, keep one "decide later" box for items you cannot place straight away. It lets you carry on sorting without forcing a choice you may regret, because rushed decisions are the ones people tend to regret. Sentimental items are best handled separately and unhurriedly, not squeezed into the same session. Give the box a firm deadline, though. Dates move, so finish sorting well before the removal and keep the final week light. Check what is left against your new home's floor plan and measurements.
+
+## When you would rather not sort it all alone
+
+Deciding what comes with you into the next chapter often carries more emotional weight than the move itself. It is also the part that is hardest to fit around a fixed removal date. If you would like someone alongside you, Chayce helps with the sorting, packing, removal and settling in, with one dedicated coordinator. You can start with a Discovery Consultation (£150, in person or by phone), which gives you a plan, timeline and budget before you commit to anything. You can book it, request a callback or call 07708 925432.
+
+<!-- SEOAI:EXPANDEDCONTENT:END -->
 <!-- SEOAI:QACONTENT:START --><!-- SEOAI:QACONTENT:END -->
 <!-- SEOAI:BREADCRUMBSCHEMA:START --><!-- SEOAI:BREADCRUMBSCHEMA:END -->
