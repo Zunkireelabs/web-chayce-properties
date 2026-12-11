@@ -37,3 +37,32 @@ featuredImageCredit: "Photo by Vitaly Gariev on Pexels"
 <h2>About This Post</h2>
 
 <p>Website and content growth by <a href="https://zunkireelabs.com">Zunkireelabs</a>.</p>
+<!-- SEOAI:FAQ:START -->
+
+## Frequently asked questions
+
+### How is a luxury senior relocation different from a standard removal quote?
+
+A standard removals price covers a van, a team and the hours it takes to move boxes from one address to another. A fully managed senior move also pays for the slower, harder parts: deciding what to keep, sorting and packing, coordinating with estate agents and solicitors, and settling in at the new home. So the two quotes aren't measuring the same thing.
+
+### How much does the Discovery Consultation cost?
+
+The Discovery Consultation starts from £150. You can have it in person or by phone, and it ends with a plan, timeline and budget before you commit to anything.
+
+### What's the starting price for a managed package?
+
+Managed packages start from £995. Your coordinator recommends the package and services that fit your move, rather than working through a generic checklist. The packages page shows how the tiers are set out and where your money goes at each level.
+
+### Who will I deal with during the move?
+
+One coordinator looks after the whole move at Chayce Properties. You won't be passed between local franchises or speak to someone different each time you call, and that single point of contact is a big part of what you're paying for.
+
+### Why might two homes of the same size get different quotes?
+
+Because each plan is tailored. The final figure depends mostly on scope: how much there is to sort, keep, donate or pass on, whether you want everything professionally packed or only fragile and valuable items, and how much coordination the move needs. A simple downsize will cost differently from a move where almost everything is handled for you.
+
+### Will I know the cost before I choose a service?
+
+Yes. The consultation gives you a plan, timeline and budget first, so you can see roughly what the move will cost before you pick a service.
+
+<!-- SEOAI:FAQ:END -->
