@@ -28,3 +28,32 @@ featuredImageCredit: "Photo by Vy Van Bui on Pexels"
 <h2>About This Post</h2>
 
 <p>Website and content growth by <a href="https://zunkireelabs.com">Zunkireelabs</a>.</p>
+<!-- SEOAI:FAQ:START -->
+
+## Frequently asked questions
+
+### What should I think about first when relocating an older parent?
+
+Start with the emotional side, because it's the one most people overlook. Someone who's lived in the same home for decades will find it hard to decide what to keep, and sorting through a lifetime of belongings takes time. Rushing it usually does more harm than good. A move that respects sentimental items and gives the person room to decide tends to settle far better.
+
+### How do health and mobility affect a senior move?
+
+They shape almost every decision. Think about the layout of the new home and whether stairs will be a problem. Consider how far it is from existing care or family, and how much lifting and reaching the person can safely manage. These points are worth settling before you commit to a property or a moving date.
+
+### Is downsizing usually part of moving a senior?
+
+Nearly always. A smaller or different home can't hold everything the old one did, so you'll need to decide what to keep, what to pass on, what to store and what to do with furniture that won't fit. A downsizing checklist is useful, but a plan built around the individual person helps more.
+
+### How much time should we allow for the move?
+
+Enough that nobody has to pack in a panic. You'll be coordinating with estate agents and solicitors and lining up the sale with the purchase, so build in a margin. Exact timescales vary from move to move, which makes it sensible to plan early rather than work back from a tight deadline.
+
+### How can we avoid scams when hiring help for an elderly relative's move?
+
+Be aware that older people, and families arranging a move for them, are unfortunately targeted by unscrupulous operators. Take time to check who you're hiring before agreeing to anything. If an offer feels rushed or unclear, that's a reason to slow down.
+
+### What does Chayce Properties do differently?
+
+Chayce is a Northampton-based moving and removals service that arranges moves across the UK. One coordinator looks after the whole move, from your first enquiry to the day you're settled in. That covers the sorting, packing, removal, coordination with agents and solicitors, and settling in afterwards. There are no handoffs between departments, so you won't have to repeat your story to someone new each week.
+
+<!-- SEOAI:FAQ:END -->

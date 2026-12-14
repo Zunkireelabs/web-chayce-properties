@@ -36,3 +36,32 @@ featuredImageCredit: "Photo by cottonbro studio on Pexels"
 <h2>About This Post</h2>
 
 <p>Website and content growth by <a href="https://zunkireelabs.com">Zunkireelabs</a>.</p>
+<!-- SEOAI:FAQ:START -->
+
+## Frequently asked questions
+
+### What resources are available to help a senior move house?
+
+There are a few kinds. Charities such as Age UK publish free guidance on later-life living, benefits and local support, and can point you to community services near you. General removals and transport firms handle the haulage, and house-clearance companies deal with what's left behind. The catch is that none of these manage the whole move, so families often end up coordinating them all themselves.
+
+### Why use one coordinator instead of booking separate companies?
+
+Because the hard parts of a senior move tend to fall between separate suppliers. Deciding what to keep, sorting and packing, the removal, dealing with estate agents and solicitors, and settling in all connect. With Chayce Properties, one coordinator looks after the whole move from your first enquiry to the day you're settled, so there are no handoffs between departments and you're never managing it alone.
+
+### What are the stages of a move with Chayce Properties?
+
+There are three. Prepare: getting the current home ready to sort, sell or move on from. Move: managing the practical details of the move itself. Settle: helping make the next home feel ready and lived-in. The same coordinator sees all three through.
+
+### Where does Chayce Properties operate?
+
+Chayce Properties is based in Northampton and arranges moves across the UK.
+
+### Is the service only for older people?
+
+It's built specifically for older people and the families arranging a move for them. Anyone who wants a fully managed move can use it too.
+
+### How is a specialist senior move service different from a big removals firm?
+
+A large removals or transport operator is set up to shift boxes at scale. A specialist coordinator focuses on continuity and care across the whole move, including the emotional decisions and the paperwork side, not just the lifting. If you're not sure how much help you need, it's worth reading what an elderly move manager does first.
+
+<!-- SEOAI:FAQ:END -->
