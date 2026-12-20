@@ -3,9 +3,9 @@ templateEngineOverride: "njk, md"
 title: "Progress Way Tidy Tip and House Clearance with Chayce Properties"
 description: "Wondering what the Progress Way tidy tip can take when you clear a home? Here is how it fits a downsizing move, and how Chayce Properties handles the sorting for you."
 date: "2026-12-10"
-featuredImage: "https://images.pexels.com/photos/17483873/pexels-photo-17483873.png?auto=compress&cs=tinysrgb&h=650&w=940"
-featuredImageAlt: "Abstract 3D render visualizing artificial intelligence and neural networks in digital form."
-featuredImageCredit: "Photo by Google DeepMind on Pexels"
+featuredImage: "https://images.pexels.com/photos/8949908/pexels-photo-8949908.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+featuredImageAlt: "Group portrait of caregivers with senior adults in a home setting."
+featuredImageCredit: "Photo by Kampus Production on Pexels"
 ---
 
 ## What people mean by the Progress Way tidy tip
