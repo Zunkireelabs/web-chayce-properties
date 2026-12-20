@@ -3,9 +3,9 @@ templateEngineOverride: "njk, md"
 title: "How Chayce Adjusts Its Moving Services to Fit Your Move"
 description: "Chayce Properties tailors packing, downsizing, managed moving and settling-in services to each move, with one coordinator from first enquiry to settled in."
 date: "2026-12-10"
-featuredImage: "https://images.pexels.com/photos/17483873/pexels-photo-17483873.png?auto=compress&cs=tinysrgb&h=650&w=940"
-featuredImageAlt: "Abstract 3D render visualizing artificial intelligence and neural networks in digital form."
-featuredImageCredit: "Photo by Google DeepMind on Pexels"
+featuredImage: "https://images.pexels.com/photos/6942737/pexels-photo-6942737.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+featuredImageAlt: "Two senior women hugging affectionately in a warm, inviting living room."
+featuredImageCredit: "Photo by cottonbro studio on Pexels"
 ---
 
 ## What "adjusting services" actually means here

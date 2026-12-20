@@ -3,9 +3,9 @@ templateEngineOverride: "njk, md"
 title: "Moving and Handling Scenarios: How Chayce Properties Plans Each One"
 description: "From downsizing to a care home move or settling an estate, Chayce Properties plans the right approach for every moving and handling scenario across the UK."
 date: "2026-12-13"
-featuredImage: "https://images.pexels.com/photos/7464731/pexels-photo-7464731.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
-featuredImageAlt: "A person handling a moving box with a 'caution this side up' label indoors."
-featuredImageCredit: "Photo by RDNE Stock project on Pexels"
+featuredImage: "https://images.pexels.com/photos/41429713/pexels-photo-41429713.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+featuredImageAlt: "Black and white street scene featuring senior adults in an urban environment."
+featuredImageCredit: "Photo by Can Ceylan on Pexels"
 ---
 
 ## Why one move is never like another
