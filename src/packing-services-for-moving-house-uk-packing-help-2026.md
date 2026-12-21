@@ -83,3 +83,4 @@ featuredImageCredit: "Photo by SHVETS production on Pexels"
 
 
 </div>
+<!-- SEOAI:BREADCRUMBSCHEMA:START --><script type="application/ld+json">{"@type":"BreadcrumbList","@context":"https://schema.org","itemListElement":[{"item":"https://chayceproperties.com/","name":"Home","@type":"ListItem","position":1},{"item":"https://chayceproperties.com/packing-services-for-moving-house-uk-packing-help-2026","name":"Packing Services for Moving House","@type":"ListItem","position":2}]}</script><!-- SEOAI:BREADCRUMBSCHEMA:END -->
