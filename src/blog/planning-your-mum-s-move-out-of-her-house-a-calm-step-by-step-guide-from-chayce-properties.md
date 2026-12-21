@@ -3,9 +3,9 @@ templateEngineOverride: "njk, md"
 title: "Planning Your Mum's Move Out of Her House: A Calm, Step-by-Step Guide from Chayce Properties"
 description: "Planning to move an elderly parent out of their home? Chayce Properties maps the whole move with one coordinator, from sorting and packing to settling in."
 date: "2026-12-20"
-featuredImage: "https://images.pexels.com/photos/8294605/pexels-photo-8294605.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
-featuredImageAlt: "White robot toy casting a shadow in a dark studio setting, highlighting artificial intelligence."
-featuredImageCredit: "Photo by Pavel Danilyuk on Pexels"
+featuredImage: "https://images.pexels.com/photos/36578169/pexels-photo-36578169.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+featuredImageAlt: "A senior woman talking with her adult daughter indoors"
+featuredImageCredit: "Photo by Kimy Moto on Pexels"
 ---
 
 ## Start with a plan, not a van

@@ -3,9 +3,9 @@ templateEngineOverride: "njk, md"
 title: "Moving My Mum: What Help Is Available for Moving an Older Parent | Chayce Properties"
 description: "Moving an older parent? See the practical help available in the UK and how Chayce Properties manages the whole move with one dedicated coordinator."
 date: "2026-12-20"
-featuredImage: "https://images.pexels.com/photos/8294605/pexels-photo-8294605.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
-featuredImageAlt: "White robot toy casting a shadow in a dark studio setting, highlighting artificial intelligence."
-featuredImageCredit: "Photo by Pavel Danilyuk on Pexels"
+featuredImage: "https://images.pexels.com/photos/7231629/pexels-photo-7231629.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+featuredImageAlt: "A senior woman and her adult daughter together at home"
+featuredImageCredit: "Photo by cottonbro studio on Pexels"
 ---
 
 ## The help that exists, from advice to a fully managed move
