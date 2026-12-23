@@ -75,15 +75,36 @@ featuredImageCredit: "Photo by RDNE Stock project on Pexels"
 
 
 </div>
-<!-- SEOAI:QACONTENT:START --><div>
-<h3 class="v2-h2">What's the actual difference between doing a move yourself and hiring a fully managed service?</h3>
-<p class="body-copy">Doing it yourself means building your own checklist, booking separate suppliers, chasing confirmations and solving problems as they arise. With a fully managed service, one coordinator turns the checklist into a plan, organises everyone involved, keeps things on schedule, and is there when plans change - you just don't have to do all the running around.</p>
-<h3 class="v2-h2">How does the fully managed process work?</h3>
-<p class="body-copy">You start with a conversation covering your dates, new home, what's moving and anything needing special care - this becomes your personalised moving plan. Then the coordinator helps you sort what to keep or store, coordinates the packing, removals and storage, and on moving day oversees the move and helps unpack the rooms you'll use first.</p>
-<h3 class="v2-h2">When is a fully managed service most helpful?</h3>
-<p class="body-copy">It's especially useful when the move involves more than just logistics - helping an elderly parent move to a smaller home, handling a move from a distance, or moving while working full time or caring for others. The coordinator takes on the organising so you and your family can concentrate on the people involved.</p>
-<h3 class="v2-h2">How does storage get handled in a fully managed move?</h3>
-<p class="body-copy">It's discussed and planned from the start, so if completion dates don't line up or you're downsizing, the process is less stressful. Items are sorted, labelled and routed to the right place, and nothing goes into storage that you'll need in the first few weeks.</p>
-<h3 class="v2-h2">Do I need to keep my own moving checklist?</h3>
-<p class="body-copy">No - the coordinator creates and works through the plan with you, so you won't need one. You'll always be able to see what's done and what's next.</p>
-</div><script type="application/ld+json">{"@type":"FAQPage","@context":"https://schema.org","mainEntity":[{"name":"What's the actual difference between doing a move yourself and hiring a fully managed service?","@type":"Question","acceptedAnswer":{"text":"Doing it yourself means building your own checklist, booking separate suppliers, chasing confirmations and solving problems as they arise. With a fully managed service, one coordinator turns the checklist into a plan, organises everyone involved, keeps things on schedule, and is there when plans change - you just don't have to do all the running around.","@type":"Answer"}},{"name":"How does the fully managed process work?","@type":"Question","acceptedAnswer":{"text":"You start with a conversation covering your dates, new home, what's moving and anything needing special care - this becomes your personalised moving plan. Then the coordinator helps you sort what to keep or store, coordinates the packing, removals and storage, and on moving day oversees the move and helps unpack the rooms you'll use first.","@type":"Answer"}},{"name":"When is a fully managed service most helpful?","@type":"Question","acceptedAnswer":{"text":"It's especially useful when the move involves more than just logistics - helping an elderly parent move to a smaller home, handling a move from a distance, or moving while working full time or caring for others. The coordinator takes on the organising so you and your family can concentrate on the people involved.","@type":"Answer"}},{"name":"How does storage get handled in a fully managed move?","@type":"Question","acceptedAnswer":{"text":"It's discussed and planned from the start, so if completion dates don't line up or you're downsizing, the process is less stressful. Items are sorted, labelled and routed to the right place, and nothing goes into storage that you'll need in the first few weeks.","@type":"Answer"}},{"name":"Do I need to keep my own moving checklist?","@type":"Question","acceptedAnswer":{"text":"No - the coordinator creates and works through the plan with you, so you won't need one. You'll always be able to see what's done and what's next.","@type":"Answer"}}]}</script><!-- SEOAI:QACONTENT:END -->
+<!-- SEOAI:QACONTENT:START --><div class="container v2-sec">
+  <details class="news-card">
+    <summary>
+      <h3 class="v2-h2">What's the actual difference between doing a move yourself and hiring a fully managed service?</h3>
+    </summary>
+    <div class="body-copy">Doing it yourself means building your own checklist, booking separate suppliers, chasing confirmations and solving problems as they arise. With a fully managed service, one coordinator turns the checklist into a plan, organises everyone involved, keeps things on schedule, and is there when plans change - you just don't have to do all the running around.</div>
+  </details>
+  <details class="news-card">
+    <summary>
+      <h3 class="v2-h2">How does the fully managed process work?</h3>
+    </summary>
+    <div class="body-copy">You start with a conversation covering your dates, new home, what's moving and anything needing special care - this becomes your personalised moving plan. Then the coordinator helps you sort what to keep or store, coordinates the packing, removals and storage, and on moving day oversees the move and helps unpack the rooms you'll use first.</div>
+  </details>
+  <details class="news-card">
+    <summary>
+      <h3 class="v2-h2">When is a fully managed service most helpful?</h3>
+    </summary>
+    <div class="body-copy">It's especially useful when the move involves more than just logistics - helping an elderly parent move to a smaller home, handling a move from a distance, or moving while working full time or caring for others. The coordinator takes on the organising so you and your family can concentrate on the people involved.</div>
+  </details>
+  <details class="news-card">
+    <summary>
+      <h3 class="v2-h2">How does storage get handled in a fully managed move?</h3>
+    </summary>
+    <div class="body-copy">It's discussed and planned from the start, so if completion dates don't line up or you're downsizing, the process is less stressful. Items are sorted, labelled and routed to the right place, and nothing goes into storage that you'll need in the first few weeks.</div>
+  </details>
+  <details class="news-card">
+    <summary>
+      <h3 class="v2-h2">Do I need to keep my own moving checklist?</h3>
+    </summary>
+    <div class="body-copy">No - the coordinator creates and works through the plan with you, so you won't need one. You'll always be able to see what's done and what's next.</div>
+  </details>
+</div>
+<script type="application/ld+json">{"@type":"FAQPage","@context":"https://schema.org","mainEntity":[{"name":"What's the actual difference between doing a move yourself and hiring a fully managed service?","@type":"Question","acceptedAnswer":{"text":"Doing it yourself means building your own checklist, booking separate suppliers, chasing confirmations and solving problems as they arise. With a fully managed service, one coordinator turns the checklist into a plan, organises everyone involved, keeps things on schedule, and is there when plans change - you just don't have to do all the running around.","@type":"Answer"}},{"name":"How does the fully managed process work?","@type":"Question","acceptedAnswer":{"text":"You start with a conversation covering your dates, new home, what's moving and anything needing special care - this becomes your personalised moving plan. Then the coordinator helps you sort what to keep or store, coordinates the packing, removals and storage, and on moving day oversees the move and helps unpack the rooms you'll use first.","@type":"Answer"}},{"name":"When is a fully managed service most helpful?","@type":"Question","acceptedAnswer":{"text":"It's especially useful when the move involves more than just logistics - helping an elderly parent move to a smaller home, handling a move from a distance, or moving while working full time or caring for others. The coordinator takes on the organising so you and your family can concentrate on the people involved.","@type":"Answer"}},{"name":"How does storage get handled in a fully managed move?","@type":"Question","acceptedAnswer":{"text":"It's discussed and planned from the start, so if completion dates don't line up or you're downsizing, the process is less stressful. Items are sorted, labelled and routed to the right place, and nothing goes into storage that you'll need in the first few weeks.","@type":"Answer"}},{"name":"Do I need to keep my own moving checklist?","@type":"Question","acceptedAnswer":{"text":"No - the coordinator creates and works through the plan with you, so you won't need one. You'll always be able to see what's done and what's next.","@type":"Answer"}}]}</script><!-- SEOAI:QACONTENT:END -->
