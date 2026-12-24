@@ -110,17 +110,17 @@ Figures and advice are summarised from these sources as published and may change
 <!-- SEOAI:INTERNALLINKS:START --><!-- SEOAI:INTERNALLINKS:END -->
 <!-- SEOAI:EXPANDEDCONTENT:START -->
 
-## Why sorting by category works better than room by room
+## Booking a van isn't the same as downsizing
 
-Clothing, books, kitchenware and paperwork are easier to judge when you can see everything of one type together. Sorting room by room spreads each type across the house, so it is harder to see how much you own and what is genuinely worth keeping. Work through one category at a time and put each item on the keep, sell, donate or let-go pile. Before you start, write down the items with real use or real meaning to you. That list gives you something to measure everything else against.
+Standard removal firms like AnyVan or Britannia will carry your boxes from the old house to the new one on moving day. That's useful, but it's the easy part. The hard part of leaving a long-time family home is deciding what comes with you, and that decision carries more emotional weight than the lifting does. A van turning up to a house that hasn't been sorted just moves the problem to the other end. Chayce works the other way round: the sorting, packing, removal and settling in all sit with one dedicated coordinator, so the deciding and the moving are handled as one job rather than two.
 
-## How to use the "decide later" box
+## Working out what to sell and what to donate
 
-Alongside the four piles, keep one "decide later" box for items you cannot place straight away. It lets you carry on sorting without forcing a choice you may regret, because rushed decisions are the ones people tend to regret. Sentimental items are best handled separately and unhurriedly, not squeezed into the same session. Give the box a firm deadline, though. Dates move, so finish sorting well before the removal and keep the final week light. Check what is left against your new home's floor plan and measurements.
+Once the keep pile is clear, the rest splits fairly quickly. Sell is for items with real value that aren't sentimental, things like furniture, electronics and collectables. Donate is for anything in good condition that someone else could genuinely use. Let go covers the worn out, broken or duplicated items that serve no purpose, and the 12-month test helps here: if you haven't used or thought about something in the last year, it rarely earns its place in a smaller home. The practical trap is leaving the leaving-pile to drift. Arrange the sale, the donation and the collection with a firm deadline, so none of it is still sitting in the hallway the week of the move.
 
-## When you would rather not sort it all alone
+## Get a plan before you lift a box
 
-Deciding what comes with you into the next chapter often carries more emotional weight than the move itself. It is also the part that is hardest to fit around a fixed removal date. If you would like someone alongside you, Chayce helps with the sorting, packing, removal and settling in, with one dedicated coordinator. You can start with a Discovery Consultation (£150, in person or by phone), which gives you a plan, timeline and budget before you commit to anything. You can book it, request a callback or call 07708 925432.
+Most downsizing problems come from having a moving date but no sequence of steps, so the order you work in matters more than the deadline itself. It helps to settle three things first: roughly where you're going, what will fit once you've measured the rooms and doorways, and how long the sorting will realistically take. A Discovery Consultation with Chayce (£150, in person or by phone) puts that on paper as a plan, a timeline and a budget before any packing starts, which is the point at which a fixed date stops feeling like pressure and starts guiding each decision.
 
 <!-- SEOAI:EXPANDEDCONTENT:END -->
 <!-- SEOAI:QACONTENT:START --><!-- SEOAI:QACONTENT:END -->
