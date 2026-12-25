@@ -65,6 +65,20 @@ Chayce provides one coordinator for sorting, packing, a fully insured removal an
 <!-- SEOAI:FAQ:START --><!-- SEOAI:FAQ:END -->
 <!-- SEOAI:SCHEMA:START --><!-- SEOAI:SCHEMA:END -->
 <!-- SEOAI:INTERNALLINKS:START --><!-- SEOAI:INTERNALLINKS:END -->
-<!-- SEOAI:EXPANDEDCONTENT:START --><!-- SEOAI:EXPANDEDCONTENT:END -->
+<!-- SEOAI:EXPANDEDCONTENT:START -->
+
+## Getting a needs assessment before you choose
+
+Don't settle the stay-or-move question from the sofa. Ask for an assessment first. Your local council can arrange an assessment of your needs, and you can request one through GOV.UK. The point is to see what your home would actually need, grab rails, a stairlift, a level-access shower, better lighting or ramps, and whether those changes are realistic for your layout. If the stairs or the layout can't be adapted well, the assessment tends to make that clear quickly, which saves you spending on work that won't solve the real problem.
+
+## Where free advice ends and the move begins
+
+Age UK gives free information and advice, and your council can explain what's available locally, including the means-tested Disabled Facilities Grant in England and the different schemes in Scotland, Wales and Northern Ireland. That guidance is worth having, and it's neutral. What it doesn't do is pack the boxes or carry the furniture. Chayce fills the gap on the moving side: one coordinator for sorting, packing, a fully insured removal and settling in, across the UK. We don't give care, legal or financial advice, so the two sit alongside each other rather than overlapping.
+
+## If you decide to move, plan the timeline early
+
+A later-life move goes better when you start early rather than under pressure. Our downsizing guide and checklist covers the steps in order, and our guide to when is the right time to downsize helps you get the timing right against things like stamp duty and removal costs. If you'd like a plan on paper before committing either way, a Discovery Consultation, £150, gives you a plan, timeline and budget, whichever direction you choose. You can book it even if you're still weighing adaptations against a smaller home.
+
+<!-- SEOAI:EXPANDEDCONTENT:END -->
 <!-- SEOAI:QACONTENT:START --><!-- SEOAI:QACONTENT:END -->
 <!-- SEOAI:BREADCRUMBSCHEMA:START --><!-- SEOAI:BREADCRUMBSCHEMA:END -->
