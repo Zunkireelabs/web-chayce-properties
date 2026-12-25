@@ -77,3 +77,4 @@ featuredImageCredit: "Photo by Tima Miroshnichenko on Pexels"
 
 
 </div>
+<!-- SEOAI:BREADCRUMBSCHEMA:START --><script type="application/ld+json">{"@type":"BreadcrumbList","@context":"https://schema.org","itemListElement":[{"item":"https://chayceproperties.com/","name":"Home","@type":"ListItem","position":1},{"item":"https://chayceproperties.com/cleaning-services-proposal-move-ready-cleaning-2026","name":"Cleaning Services Proposal","@type":"ListItem","position":2}]}</script><!-- SEOAI:BREADCRUMBSCHEMA:END -->

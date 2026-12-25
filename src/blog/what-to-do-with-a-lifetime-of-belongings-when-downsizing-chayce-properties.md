@@ -3,9 +3,9 @@ templateEngineOverride: "njk, md"
 title: "What to Do With a Lifetime of Belongings When Downsizing | Chayce Properties"
 description: "A practical UK guide from Chayce Properties on sorting, keeping, selling and clearing possessions when you downsize after decades in one home."
 date: "2026-12-19"
-featuredImage: "https://images.pexels.com/photos/8294605/pexels-photo-8294605.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
-featuredImageAlt: "White robot toy casting a shadow in a dark studio setting, highlighting artificial intelligence."
-featuredImageCredit: "Photo by Pavel Danilyuk on Pexels"
+featuredImage: "https://images.pexels.com/photos/8815814/pexels-photo-8815814.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+featuredImageAlt: "A senior couple and a young man in suits walking down a modern indoor staircase."
+featuredImageCredit: "Photo by Kampus Production on Pexels"
 ---
 
 ## Start with the home you're moving to
