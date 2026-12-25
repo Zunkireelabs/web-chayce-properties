@@ -38,3 +38,32 @@ featuredImageCredit: "Photo by Vlada Karpovich on Pexels"
 <h2>About This Post</h2>
 
 <p>Website and content growth by <a href="https://zunkireelabs.com">Zunkireelabs</a>.</p>
+<!-- SEOAI:FAQ:START -->
+
+## Frequently asked questions
+
+### What's the first step when relocating an elderly parent?
+
+Start with the destination, not the packing. Decide where your relative is going (a smaller home, nearer family, a retirement village, or care), the timeline, and the budget before you sort a single box. At Chayce Properties a Discovery Consultation, from £150, in person or by phone, covers the home, the timeline and the budget, and ends with a plan before you commit to anything.
+
+### How does the move process break down?
+
+Into three stages: Prepare, Move and Settle. Prepare is getting the current home ready to sort, sell or move on from, including deciding what to keep. Move is the removal logistics, transport, and coordination with estate agents and solicitors. Settle is making the new home feel lived-in, with beds made and essentials unpacked, so your relative isn't left among boxes on the first night.
+
+### What if we're not ready to decide what to keep?
+
+A downsizing checklist brings structure to decisions that can otherwise stall for weeks. For many older people, deciding what to keep is the hardest part of the whole move, so it helps to work through it rather than rush. Where belongings can't go straight to the new address, storage during a move can bridge the gap without forcing quick decisions.
+
+### Why does having one coordinator help?
+
+The stress of an elderly move rarely comes from any single task. It comes from holding all the tasks together at once. Chayce manages the move across all three stages with one partner, so there's no gap between selling the old home and feeling at home in the new one.
+
+### Does Chayce handle the property sale alongside the move?
+
+Yes. The Move stage includes coordination with estate agents and solicitors so the physical move lines up with the legal and property side. The aim is that the sale of the old home and the settling into the new one connect, rather than leaving a gap between the two.
+
+### Where does Chayce Properties operate?
+
+Chayce is a later-life moving service based in Northampton, working with families relocating an elderly parent or relative in the UK. You can book a Discovery Consultation to go through your situation and get a plan before committing.
+
+<!-- SEOAI:FAQ:END -->
