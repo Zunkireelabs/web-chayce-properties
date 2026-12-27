@@ -59,8 +59,8 @@ For a longer list, see [questions to ask before choosing a removals company for 
 | Package | From | What it covers |
 |---|---|---|
 | [Discovery Consultation](/discovery/) | £150 | One-hour personalised plan, timeline and budget |
-| [Bronze Essentials](/bronze-essentials/) | £995 | Packing, insured removal, furniture reassembly, light cleaning |
-| [Silver Comfort](/silver-comfort/) | £1,850 | Full-service move with a dedicated coordinator, declutter help, deep clean and unpacking |
+| [Bronze Essentials](/bronze-essentials/) | £995 | Packing, insured removal, furniture reassembly, light cleaning and a dedicated coordinator |
+| [Silver Comfort](/silver-comfort/) | £1,850 | Full-service move: adds declutter help, deep clean and unpacking |
 | [Gold Prestige](/gold-prestige/) | £3,250 | Adds solicitor coordination, home staging and storage |
 | [Platinum Bespoke](/platinum-bespoke/) | £6,500 | Fully bespoke relocation with a personal concierge and ongoing support |
 
@@ -71,8 +71,8 @@ The published inclusions make the choice simpler. Match your situation to the lo
 | If your situation is... | Package | Price from | What that package adds |
 |---|---|---|---|
 | You are not sure what you need yet | [Discovery Consultation](/discovery/) | £150 | A one-hour session, in person in Northampton or by phone, giving a personalised move plan, timeline and budget |
-| You have already sorted your belongings and need them packed and moved | [Bronze Essentials](/bronze-essentials/) | £995 | Packing, fully insured removal, furniture reassembly and light cleaning |
-| You want one coordinator to manage the whole move, including sorting | [Silver Comfort](/silver-comfort/) | £1,850 | Declutter support, staging, a deep clean, unpacking and a dedicated coordinator |
+| You have already sorted your belongings and need them packed and moved | [Bronze Essentials](/bronze-essentials/) | £995 | Packing, fully insured removal, furniture reassembly, light cleaning and a dedicated coordinator |
+| You want help with the whole move, including sorting and unpacking | [Silver Comfort](/silver-comfort/) | £1,850 | Declutter support, staging, a deep clean and unpacking |
 | Your sale and purchase need coordinating, or dates will not line up | [Gold Prestige](/gold-prestige/) | £3,250 | Solicitor coordination, home staging and up to six weeks of storage |
 | You want a fully bespoke relocation with ongoing help | [Platinum Bespoke](/platinum-bespoke/) | £6,500 | A personal concierge and three months of post-move support |
 

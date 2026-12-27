@@ -21,7 +21,7 @@
         {{ navDropdown("Packages", "packages", activeKey, [
           {"href": "/packages/", "label": "Compare All Packages", "desc": "Prices and inclusions side by side"},
           {"href": "/bronze-essentials/", "label": "Bronze Essentials", "desc": "Packing and removals, from £" + ((site.packages | findByKey("bronze")).price | gbp)},
-          {"href": "/silver-comfort/", "label": "Silver Comfort", "desc": "Full service with a coordinator, from £" + ((site.packages | findByKey("silver")).price | gbp)},
+          {"href": "/silver-comfort/", "label": "Silver Comfort", "desc": "Full service, sorting to unpacking, from £" + ((site.packages | findByKey("silver")).price | gbp)},
           {"href": "/gold-prestige/", "label": "Gold Prestige", "desc": "Viewings, staging and legal coordination, from £" + ((site.packages | findByKey("gold")).price | gbp)},
           {"href": "/platinum-bespoke/", "label": "Platinum Bespoke", "desc": "A fully bespoke relocation, from £" + ((site.packages | findByKey("platinum")).price | gbp)}
         ]) }}
