@@ -4,9 +4,9 @@ permalink: "/blog/retirement-housing-options-in-the-uk-a-chayce-properties-guide
 title: "Retirement Housing Options in the UK: A Chayce Properties Guide"
 description: "Sheltered housing, retirement villages or a care home? Chayce Properties compares the main later-life housing options in the UK and how to move into one."
 date: "2026-12-25"
-featuredImage: "https://images.pexels.com/photos/8849295/pexels-photo-8849295.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
-featuredImageAlt: "Abstract illustration of AI with silhouette head full of eyes, symbolizing observation and technology."
-featuredImageCredit: "Photo by Tara Winstead on Pexels"
+featuredImage: "https://images.pexels.com/photos/6817702/pexels-photo-6817702.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+featuredImageAlt: "An older couple playing chess together on a sofa at home."
+featuredImageCredit: "Photo by Yan Krukau on Pexels"
 sources:
   - name: "Care homes - Social care and support guide - NHS"
     url: "https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/care-homes/"
