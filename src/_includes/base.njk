@@ -17,7 +17,7 @@ if (/^(www\.)?chayceproperties\.com$/.test(location.hostname)) {
   gtag('config', 'G-RXT1PVN3Z0');
 }
 </script>
-<title>{{ title | safe }}</title>
+<title>{{ (seoTitle or title) | safe }}</title>
 {% if description %}<meta name="description" content="{{ description | safe }}">{% endif %}
 <link rel="canonical" href="{{ canonicalUrl or (site.url + page.url) }}">
 <link rel="alternate" hreflang="en-GB" href="{{ canonicalUrl or (site.url + page.url) }}">
