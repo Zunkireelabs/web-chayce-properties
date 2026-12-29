@@ -152,17 +152,17 @@ For the packing itself, see [how to pack for a house move in the UK, room by roo
 <!-- SEOAI:INTERNALLINKS:START --><!-- SEOAI:INTERNALLINKS:END -->
 <!-- SEOAI:EXPANDEDCONTENT:START -->
 
-## The Final Fortnight Before Moving Day
+## 2 Weeks Before: Confirm Everything in Writing
 
-Two weeks out, the job shifts from packing to confirming. Call your removal firm back and get the date, arrival time and address down in writing rather than left as a phone conversation you half remember. This is the point to redirect your post so letters follow you to the new place, and to start updating your address with the people who need it. The short version holds here: confirm the details in writing so nothing lands as a surprise on the day itself.
+By now the removal date should be fixed, so get it confirmed in writing with your removal company rather than left as a verbal agreement. This is the window to redirect your post and update your address with the people who need it. Work through who to tell methodically; our change of address checklist sets out that list in full. If you told your mortgage provider or landlord of the move date a few weeks back, check that nothing has shifted on their side either.
 
-## Who to Tell About Your Move
+## Moving Day: Keep the Essentials With You
 
-Your lender or landlord should already know your move date from the six-week mark, but they're only the start. The list of people to notify runs longer than most expect, which is why it's worth working through it steadily rather than in the final week. For the full run of who needs your new address, from utilities to the DVLA, see our change of address checklist and set up your post redirection in good time.
+The one rule that saves the most stress is to keep your essentials with you rather than loading them onto the van. Pack a separate box or bag with the things you'll reach for first and last: kettle, phone chargers, medication, a change of clothes, the kettle and mugs, and the paperwork for the move. Because every box was labelled with its destination room when you packed, the team unloading knows where each one goes without asking you to decide in the middle of a busy day.
 
-## Moving Day Itself: Keep Essentials With You
+## Storage Between Properties, If Your Dates Don't Line Up
 
-Pack a box or bag you carry yourself, not one that goes on the van. Kettle, mugs, phone chargers, medication, a change of clothes and the paperwork for the move all belong in it. Boxes labelled by destination room make the unload quicker, so the removal team knows where each one goes without asking. For an older parent, Chayce can run moving day with you, with one DBS-checked coordinator handling the sorting, packing, insured removal and settling in.
+Chains don't always complete neatly, and sometimes the date you move out and the date you move in are a week or more apart. That's why getting storage quotes early, around six weeks before, is on this checklist: it's far easier to arrange space in advance than to scramble for it in the final week. Chayce can hold your belongings between properties as part of a managed move, so nothing has to go into a lock-up you then have to organise yourself. If this move is for an older parent, that storage sits alongside the sorting, packing, insured removal and settling-in, run by one DBS-checked coordinator.
 
 <!-- SEOAI:EXPANDEDCONTENT:END -->
 <!-- SEOAI:QACONTENT:START --><!-- SEOAI:QACONTENT:END -->
